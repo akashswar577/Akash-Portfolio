@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- Navigation Bar -->
+  <nav class="bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        
+        <!-- Logo -->
+        <div class="text-xl font-bold">
+          Akash Portfolio
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-6">
+          <a href="index.html" class="hover:text-yellow-400">Home</a>
+          <a href="about.html" class="hover:text-yellow-400">About</a>
+          <a href="portfolio.html" class="hover:text-yellow-400">Portfolio</a>
+          <a href="service.html" class="hover:text-yellow-400">Service</a>
+          <a href="contact.html" class="hover:text-yellow-400">Contact</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            ☰
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-800">
+      <a href="index.html" class="block px-4 py-2 hover:bg-gray-700">Home</a>
+      <a href="about.html" class="block px-4 py-2 hover:bg-gray-700">About</a>
+      <a href="portfolio.html" class="block px-4 py-2 hover:bg-gray-700">Portfolio</a>
+      <a href="service.html" class="block px-4 py-2 hover:bg-gray-700">Service</a>
+      <a href="contact.html" class="block px-4 py-2 hover:bg-gray-700">Contact</a>
+    </div>
+  </nav>
+<!-- 1. Page Title Section (Hero) -->
+<section class="bg-indigo-600 text-white py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Akash</h1>
+    <p class="text-xl">Web Developer & UI Designer</p>
+  </div>
+</section>
+
+<!-- 2. Personal Information Section -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://img.freepik.com/free-photo/confident-businessman_23-2148435160.jpg"
+         class="rounded-lg shadow-lg" alt="Profile">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-4">Personal Information</h2>
+      <p class="text-gray-600 mb-2"><strong>Name:</strong> Akash</p>
+      <p class="text-gray-600 mb-2"><strong>Email:</strong> Akash@example.com</p>
+      <p class="text-gray-600 mb-2"><strong>Phone:</strong> +88017654554</p>
+      <p class="text-gray-600"><strong>Location:</strong> BCTI, KHulna</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Education Information Section -->
+<section class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Education</h2>
+
+    <div class="space-y-6">
+      <div class="bg-gray-100 p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold">Bachelor of Computer Science</h3>
+        <p class="text-gray-600">Buet University (2018 – 2022)</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold">Higher Secondary Education</h3>
+        <p class="text-gray-600">ABC College (2016 – 2018)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Special Section -->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Special Skills</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="font-semibold text-xl mb-2">Responsive Design</h3>
+        <p class="text-gray-600">Mobile-first & cross-browser layouts</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="font-semibold text-xl mb-2">UI/UX</h3>
+        <p class="text-gray-600">Clean and user-focused interfaces</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="font-semibold text-xl mb-2">Performance</h3>
+        <p class="text-gray-600">Fast loading optimized websites</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Training & Certification Section (Modal) -->
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6">Training & Certifications</h2>
+
+    <!-- Modal Button -->
+    <button onclick="openModal()"
+      class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">
+      View Certifications
+    </button>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center">
+  <div class="bg-white rounded-lg p-8 max-w-lg w-full">
+    <h3 class="text-2xl font-bold mb-4">Certifications</h3>
+<img src="Asset/df-web-development-certificate.webp" alt="">
+    <ul class="list-disc list-inside text-gray-600 space-y-2">
+      <li>Full Stack Web Development – Udemy</li>
+      <li>UI/UX Design Certification – Coursera</li>
+      <li>JavaScript Advanced Training – FreeCodeCamp</li>
+    </ul>
+
+    <button onclick="closeModal()"
+      class="mt-6 bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">
+      Close
+    </button>
+  </div>
+</div>
+
+<!-- 6. Working Experience Section -->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Working Experience</h2>
+
+    <div class="space-y-6">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold">Frontend Developer</h3>
+        <p class="text-gray-600">Tech Company (2022 – Present)</p>
+        <p class="text-gray-500 mt-2">
+          Developed responsive websites using HTML, Tailwind CSS, and JavaScript.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold">Web Design Intern</h3>
+        <p class="text-gray-600">Creative Studio (2021 – 2022)</p>
+        <p class="text-gray-500 mt-2">
+          Assisted in UI design and website maintenance.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-4">
+    <p id="datetime"></p>
+    <p>&copy; 2025 Portfolio. All rights reserved.</p>
+  </footer>
+  <!-- Modal Script -->
+<script>
+  function openModal() {
+    document.getElementById('modal').classList.remove('hidden');
+  }
+  function closeModal() {
+    document.getElementById('modal').classList.add('hidden');
+  }
+</script>
+
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Live Date & Time
+    function updateDateTime() {
+      const now = new Date();
+      document.getElementById("datetime").innerText = now.toLocaleString();
+    }
+    setInterval(updateDateTime, 1000);
+    updateDateTime();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
